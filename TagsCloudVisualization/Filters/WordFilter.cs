@@ -1,8 +1,8 @@
 namespace TagsCloudVisualization.Filters;
 
-public class TagsFilter : IFilter
+public class WordFilter : IFilter
 {
-    private readonly HashSet<string> _boringWords = new() { "Дэдлайн" };
+    private readonly HashSet<string> boringWords = new() { "Дэдлайн" };
 
     public IEnumerable<string> Filter(IEnumerable<string> words)
     {
